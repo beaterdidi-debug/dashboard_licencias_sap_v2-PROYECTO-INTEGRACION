@@ -106,3 +106,4 @@ a la sesion que inicia Docker Desktop. Si `docker info` falla desde Jenkins aunq
 funcione en CMD, revisar la cuenta del servicio Jenkins y sus permisos de acceso al
 motor Docker. No almacenar contrasenas ni tokens directamente en el Jenkinsfile.
 Prueba de integración continua CI/CD con Jenkins...
+Prueba 5. Ejecución automática: publicar un cambio en la rama main y verificar que GitHub Actions inicie el workflow.
